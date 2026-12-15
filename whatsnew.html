@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's New — MIHORA Dark+</title>
+<style>
+:root{--bg:#ffffff;--text:#17202a;--muted:#5d6d7e;--card:#f6f8fb;--line:#e3e9f0;--accent:#6c5ce7}
+body.dark{--bg:#12151c;--text:#e8ecf3;--muted:#a7b0c2;--card:#1b202b;--line:#2a3040;--accent:#9b8cff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;transition:background .25s,color .25s}
+.wrap{max-width:780px;margin:0 auto;padding:32px 20px 64px}header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}.updated{color:var(--muted);margin:0}button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);padding:9px 14px;border-radius:999px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}h2{font-size:20px;margin:26px 0 8px}.badge{display:inline-block;background:var(--accent);color:#fff;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700}ul{padding-left:22px}li{margin:7px 0}a{color:var(--accent)}footer{color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:14px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><div><h1>What's New — MIHORA Dark+</h1><p class="updated">Release notes for the MIHORA Dark+ browser extension. Future updates will be listed here and can be shown in the extension.</p></div><button id="toggle" type="button" aria-label="Toggle dark mode">🌙 Dark mode</button></header>
+<section class="card"><p><span class="badge">v2.0.0</span> &nbsp;<strong>15 December 2026</strong></p><h2 style="margin-top:12px">What's new in v2.0.0</h2><ul><li>Dark mode for websites with per-site controls and a light/dark toggle.</li><li>Font controls, including optional Google Fonts with system fonts as the fallback.</li><li>Reader mode for a cleaner reading view.</li><li>Screenshots and recording, saved only where you choose.</li><li>Media and link tools, including broken-link checking with results shown only to you.</li><li>Cookie and cache clearing on demand, or automatically if you enable auto-clear.</li><li>Bundled blocking rules — no analytics, no telemetry, and no remote code.</li></ul><p>Your settings stay on your device. MIHORA Dark+ does not collect, transmit, sell, or share personal data. See the <a href="index.html">Privacy Policy</a> for details.</p></section>
+<footer>MIHORA Dark+ — What's New · <a href="index.html">Privacy Policy</a></footer>
+</main>
+<script>const b=document.getElementById('toggle');function upd(){const d=document.body.classList.contains('dark');b.textContent=d?'☀️ Light mode':'🌙 Dark mode';try{localStorage.setItem('mihora-theme',d?'dark':'light')}catch(e){}}try{if(localStorage.getItem('mihora-theme')==='dark')document.body.classList.add('dark')}catch(e){}upd();b.addEventListener('click',()=>{document.body.classList.toggle('dark');upd()});</script>
+</body>
+</html>

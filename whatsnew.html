@@ -3,21 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What's New in MIHORA Dark+ — release notes and updates.">
 <title>What's New — MIHORA Dark+</title>
 <style>
-:root{--bg:#ffffff;--text:#17202a;--muted:#5d6d7e;--card:#f6f8fb;--line:#e3e9f0;--accent:#6c5ce7}
-body.dark{--bg:#12151c;--text:#e8ecf3;--muted:#a7b0c2;--card:#1b202b;--line:#2a3040;--accent:#9b8cff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;transition:background .25s,color .25s}
-.wrap{max-width:780px;margin:0 auto;padding:32px 20px 64px}header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-h1{font-size:32px;line-height:1.2;margin:0 0 8px}.updated{color:var(--muted);margin:0}button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);padding:9px 14px;border-radius:999px;font-weight:600}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}h2{font-size:20px;margin:26px 0 8px}.badge{display:inline-block;background:var(--accent);color:#fff;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700}ul{padding-left:22px}li{margin:7px 0}a{color:var(--accent)}footer{color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:14px}
+:root{--bg:#ffffff;--bg2:#f4f6fb;--text:#101828;--muted:#667085;--card:#ffffff;--line:#e6e9f2;--accent:#6d28d9;--accent2:#2563eb;--grad:linear-gradient(135deg,#6d28d9,#2563eb);--shadow:0 18px 45px rgba(16,24,40,.08);--radius:22px}
+body.dark{--bg:#0b1020;--bg2:#11172b;--text:#eef2ff;--muted:#a5b4d4;--card:#141b31;--line:#263154;--accent:#a78bfa;--accent2:#60a5fa;--shadow:0 18px 45px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+.topbar{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:920px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em}.logo{width:36px;height:36px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:19px;box-shadow:var(--shadow)}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px 16px;border-radius:999px;font:600 14px inherit;box-shadow:0 2px 10px rgba(16,24,40,.05)}button:hover{transform:translateY(-1px)}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 72px}
+.hero{background:linear-gradient(135deg,var(--bg2),var(--bg));border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,52px);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;background:var(--grad);opacity:.16}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;color:var(--accent)}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.08;letter-spacing:-.03em;margin:18px 0 12px;max-width:640px}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.updated{color:var(--muted);margin:0;font-size:15px}.lead{color:var(--muted);font-size:clamp(16px,2.4vw,19px);max-width:640px;margin:14px 0 0}
+.release{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,4vw,34px);box-shadow:0 8px 28px rgba(16,24,40,.05)}
+.badge{display:inline-block;background:var(--grad);color:#fff;padding:6px 13px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.03em}
+.date{color:var(--muted);font-weight:700;margin-left:10px}h2{font-size:clamp(22px,3.4vw,28px);line-height:1.25;margin:16px 0 10px;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.feature{border:1px solid var(--line);background:var(--bg2);border-radius:18px;padding:18px;display:flex;gap:13px;align-items:flex-start}
+.icon{flex:0 0 42px;width:42px;height:42px;border-radius:13px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:20px}
+.feature strong{display:block;line-height:1.35;margin-bottom:4px}.feature p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}.note{margin-top:18px;background:var(--grad);color:#fff;border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}.note a{color:#fff;text-decoration:underline}
+footer{margin-top:28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);padding:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:14px}a{color:var(--accent);font-weight:700;text-decoration:none}a:hover{text-decoration:underline}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.topbar-in{padding:10px 16px}.wrap{padding:18px 14px 48px}.hero,.release{border-radius:22px}footer{flex-direction:column}.date{display:block;margin:10px 0 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="topbar-in"><div class="brand"><div class="logo">◐</div><div>MIHORA Dark+<small>Release notes</small></div></div><button id="toggle" type="button" aria-label="Toggle dark mode">🌙 Dark mode</button></div></div>
 <main class="wrap">
-<header><div><h1>What's New — MIHORA Dark+</h1><p class="updated">Release notes for the MIHORA Dark+ browser extension. Future updates will be listed here and can be shown in the extension.</p></div><button id="toggle" type="button" aria-label="Toggle dark mode">🌙 Dark mode</button></header>
-<section class="card"><p><span class="badge">v2.0.0</span> &nbsp;<strong>15 December 2026</strong></p><h2 style="margin-top:12px">What's new in v2.0.0</h2><ul><li>Dark mode for websites with per-site controls and a light/dark toggle.</li><li>Font controls, including optional Google Fonts with system fonts as the fallback.</li><li>Reader mode for a cleaner reading view.</li><li>Screenshots and recording, saved only where you choose.</li><li>Media and link tools, including broken-link checking with results shown only to you.</li><li>Cookie and cache clearing on demand, or automatically if you enable auto-clear.</li><li>Bundled blocking rules — no analytics, no telemetry, and no remote code.</li></ul><p>Your settings stay on your device. MIHORA Dark+ does not collect, transmit, sell, or share personal data. See the <a href="index.html">Privacy Policy</a> for details.</p></section>
-<footer>MIHORA Dark+ — What's New · <a href="index.html">Privacy Policy</a></footer>
+<section class="hero"><span class="eyebrow">✨ What’s New</span><h1>What’s New — <span>MIHORA Dark+</span></h1><p class="lead">Release notes for the MIHORA Dark+ browser extension. Future updates will be listed here and can be shown in the extension.</p></section>
+<section class="release"><span class="badge">v2.0.0</span><span class="date">15 December 2026</span><h2>What’s new in v2.0.0</h2><ul class="grid">
+<li class="feature"><span class="icon">◐</span><span><strong>Dark mode for websites</strong><p>Dark mode for websites with per-site controls and a light/dark toggle.</p></span></li>
+<li class="feature"><span class="icon">Aa</span><span><strong>Font controls</strong><p>Font controls, including optional Google Fonts with system fonts as the fallback.</p></span></li>
+<li class="feature"><span class="icon">📖</span><span><strong>Reader mode</strong><p>Reader mode for a cleaner reading view.</p></span></li>
+<li class="feature"><span class="icon">📸</span><span><strong>Screenshots and recording</strong><p>Screenshots and recording, saved only where you choose.</p></span></li>
+<li class="feature"><span class="icon">🔗</span><span><strong>Media and link tools</strong><p>Media and link tools, including broken-link checking with results shown only to you.</p></span></li>
+<li class="feature"><span class="icon">🧹</span><span><strong>Cookies and cache</strong><p>Cookie and cache clearing on demand, or automatically if you enable auto-clear.</p></span></li>
+<li class="feature"><span class="icon">🛡️</span><span><strong>Private by design</strong><p>Bundled blocking rules — no analytics, no telemetry, and no remote code.</p></span></li>
+</ul><div class="note">Your settings stay on your device. MIHORA Dark+ does not collect, transmit, sell, or share personal data. See the <a href="index.html">Privacy Policy</a> for details.</div></section>
+<footer><span>MIHORA Dark+ — What’s New</span><span><a href="index.html">Privacy Policy →</a></span></footer>
 </main>
 <script>const b=document.getElementById('toggle');function upd(){const d=document.body.classList.contains('dark');b.textContent=d?'☀️ Light mode':'🌙 Dark mode';try{localStorage.setItem('mihora-theme',d?'dark':'light')}catch(e){}}try{if(localStorage.getItem('mihora-theme')==='dark')document.body.classList.add('dark')}catch(e){}upd();b.addEventListener('click',()=>{document.body.classList.toggle('dark');upd()});</script>
 </body>

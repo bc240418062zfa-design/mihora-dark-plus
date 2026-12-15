@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MIHORA Dark+</title>
+<style>
+:root{--bg:#ffffff;--text:#17202a;--muted:#5d6d7e;--card:#f6f8fb;--line:#e3e9f0;--accent:#6c5ce7}
+body.dark{--bg:#12151c;--text:#e8ecf3;--muted:#a7b0c2;--card:#1b202b;--line:#2a3040;--accent:#9b8cff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;transition:background .25s,color .25s}
+.wrap{max-width:780px;margin:0 auto;padding:32px 20px 64px}header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}.updated{color:var(--muted);margin:0}button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);padding:9px 14px;border-radius:999px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}h2{font-size:20px;margin:26px 0 8px}ul{padding-left:22px}li{margin:7px 0}a{color:var(--accent)}footer{color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:14px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><div><h1>Privacy Policy — MIHORA Dark+</h1><p class="updated">Last updated: 15 December 2026</p></div><button id="toggle" type="button" aria-label="Toggle dark mode">🌙 Dark mode</button></header>
+<div class="card"><strong>Short version:</strong> MIHORA Dark+ does not collect, transmit, sell, or share your personal data.</div>
+<h2>Data collection</h2><p>MIHORA Dark+ does not collect, transmit, sell, or share personal data. The extension contains no analytics, no telemetry, no advertising SDK, and no remote code. Its blocking rules are bundled with the extension.</p>
+<h2>Local storage</h2><p>Your settings are stored locally via extension storage on your device. They never leave your device unless you choose to use a feature that explicitly sends a request described below.</p>
+<h2>How page content is processed</h2><p>Page content is processed only on your device to provide dark mode, fonts, Reader mode, screenshots, recording, media handling, and link checking. Content is saved only where you choose to save it.</p>
+<h2>Broken-link checking</h2><p>When you use the broken-link check, requests are made by your browser to the links on the page being checked. The results are shown only to you.</p>
+<h2>Fonts and third-party requests</h2><p>MIHORA Dark+ offers optional Google Fonts. If you do not enable that option, system fonts are used instead. Other than optional Google Fonts, the extension makes no other third-party requests.</p>
+<h2>Cookies and cache</h2><p>Cookies and cache are cleared only when you press the clear button, or automatically if you have enabled auto-clear in settings.</p>
+<h2>Contact</h2><p>For questions about this privacy policy, please contact us via the support link on the extension’s store listing.</p>
+<footer>MIHORA Dark+ — Privacy Policy · <a href="whatsnew.html">What’s New</a></footer>
+</main>
+<script>const b=document.getElementById('toggle');function upd(){const d=document.body.classList.contains('dark');b.textContent=d?'☀️ Light mode':'🌙 Dark mode';try{localStorage.setItem('mihora-theme',d?'dark':'light')}catch(e){}}try{if(localStorage.getItem('mihora-theme')==='dark')document.body.classList.add('dark')}catch(e){}upd();b.addEventListener('click',()=>{document.body.classList.toggle('dark');upd()});</script>
+</body>
+</html>
